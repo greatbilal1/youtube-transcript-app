@@ -12,6 +12,14 @@ A modern, single-page **React + Vite + TypeScript** web app that runs entirely i
 - **History** — sessions auto-save to IndexedDB (Dexie). Browse, search, and restore past sessions.
 - **Bring your own key** — no backend. Your API key is kept in memory and sent only to the provider you configure; it is written to disk only if you tick "Remember API keys on this device" in Settings.
 
+```mermaid
+flowchart LR
+  T[Transcript .txt] --> B[Your browser]
+  B --> S[(History on this device)]
+  B <--> P[The AI provider you choose]
+  P --> O[Summary, chat, mindmap]
+```
+
 ## Getting Started
 
 ```bash
